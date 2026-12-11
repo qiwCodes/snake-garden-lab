@@ -1,0 +1,7 @@
+node_modules/
+results-local/
+reel/
+.env
+.env.*
+.DS_Store
+Thumbs.db

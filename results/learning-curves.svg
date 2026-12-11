@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img" aria-labelledby="title">
+<title id="title">Snake Garden Lab: measured learning curves</title>
+<rect width="900" height="400" rx="18" fill="#132219"/>
+<text x="44" y="49" fill="#fff2ce" font-family="system-ui,sans-serif" font-weight="700" font-size="28">How the garden learned</text>
+<text x="45" y="77" fill="#c4cbb4" font-family="system-ui,sans-serif" font-size="16">Mean apples per episode · 12 held-out episodes per training seed</text>
+<line x1="68" x2="853" y1="318" y2="318" stroke="#425a47"/>
+<text x="53" y="322" text-anchor="end" fill="#c4cbb4" font-family="monospace" font-size="13">0</text>
+<line x1="68" x2="853" y1="273.2" y2="273.2" stroke="#425a47"/>
+<text x="53" y="277.2" text-anchor="end" fill="#c4cbb4" font-family="monospace" font-size="13">5</text>
+<line x1="68" x2="853" y1="228.39999999999998" y2="228.39999999999998" stroke="#425a47"/>
+<text x="53" y="232.39999999999998" text-anchor="end" fill="#c4cbb4" font-family="monospace" font-size="13">10</text>
+<line x1="68" x2="853" y1="183.6" y2="183.6" stroke="#425a47"/>
+<text x="53" y="187.6" text-anchor="end" fill="#c4cbb4" font-family="monospace" font-size="13">15</text>
+<line x1="68" x2="853" y1="138.79999999999998" y2="138.79999999999998" stroke="#425a47"/>
+<text x="53" y="142.79999999999998" text-anchor="end" fill="#c4cbb4" font-family="monospace" font-size="13">20</text>
+<line x1="68" x2="853" y1="93.99999999999997" y2="93.99999999999997" stroke="#425a47"/>
+<text x="53" y="97.99999999999997" text-anchor="end" fill="#c4cbb4" font-family="monospace" font-size="13">25</text>
+<text x="68" y="340" text-anchor="middle" fill="#c4cbb4" font-family="monospace" font-size="13">1</text>
+<text x="176.27586206896552" y="340" text-anchor="middle" fill="#c4cbb4" font-family="monospace" font-size="13">5</text>
+<text x="311.62068965517244" y="340" text-anchor="middle" fill="#c4cbb4" font-family="monospace" font-size="13">10</text>
+<text x="446.9655172413793" y="340" text-anchor="middle" fill="#c4cbb4" font-family="monospace" font-size="13">15</text>
+<text x="582.3103448275862" y="340" text-anchor="middle" fill="#c4cbb4" font-family="monospace" font-size="13">20</text>
+<text x="717.6551724137931" y="340" text-anchor="middle" fill="#c4cbb4" font-family="monospace" font-size="13">25</text>
+<text x="853" y="340" text-anchor="middle" fill="#c4cbb4" font-family="monospace" font-size="13">30</text>
+<polyline points="68.00,304.56 95.07,298.59 122.14,250.80 149.21,270.21 176.28,229.15 203.34,219.44 230.41,213.47 257.48,182.85 284.55,223.92 311.62,193.31 338.69,193.31 365.76,193.31 392.83,193.31 419.90,168.67 446.97,168.67 474.03,168.67 501.10,170.16 528.17,170.16 555.24,167.17 582.31,164.19 609.38,164.19 636.45,191.81 663.52,191.81 690.59,191.81 717.66,191.81 744.72,191.81 771.79,160.45 798.86,160.45 825.93,160.45 853.00,160.45" fill="none" stroke="#d2ee9f" stroke-width="2.5"/>
+<text x="69" y="376" fill="#d2ee9f" font-family="monospace" font-size="15">● Seed 2407</text>
+<polyline points="68.00,304.56 95.07,285.89 122.14,291.12 149.21,247.81 176.28,247.81 203.34,247.81 230.41,230.64 257.48,226.16 284.55,226.16 311.62,226.16 338.69,273.20 365.76,273.20 392.83,273.20 419.90,230.64 446.97,230.64 474.03,230.64 501.10,230.64 528.17,230.64 555.24,230.64 582.31,230.64 609.38,230.64 636.45,230.64 663.52,214.21 690.59,214.21 717.66,214.21 744.72,214.21 771.79,214.21 798.86,214.21 825.93,214.21 853.00,214.21" fill="none" stroke="#f1b675" stroke-width="2.5"/>
+<text x="219" y="376" fill="#f1b675" font-family="monospace" font-size="15">● Seed 137</text>
+<polyline points="68.00,299.33 95.07,282.91 122.14,226.16 149.21,226.16 176.28,233.63 203.34,252.29 230.41,194.80 257.48,194.80 284.55,194.80 311.62,194.80 338.69,194.80 365.76,194.80 392.83,194.80 419.90,194.80 446.97,194.80 474.03,194.80 501.10,194.80 528.17,194.80 555.24,194.80 582.31,194.80 609.38,194.80 636.45,194.80 663.52,194.80 690.59,194.80 717.66,194.80 744.72,194.80 771.79,194.80 798.86,194.80 825.93,194.80 853.00,194.80" fill="none" stroke="#77c9b7" stroke-width="2.5"/>
+<text x="369" y="376" fill="#77c9b7" font-family="monospace" font-size="15">● Seed 2027</text>
+<polyline points="68.00,303.81 95.07,291.12 122.14,291.87 149.21,263.49 176.28,272.45 203.34,206.75 230.41,206.75 257.48,253.04 284.55,220.93 311.62,220.93 338.69,220.93 365.76,220.93 392.83,220.93 419.90,223.17 446.97,246.32 474.03,246.32 501.10,246.32 528.17,181.36 555.24,179.12 582.31,179.12 609.38,179.12 636.45,178.37 663.52,162.69 690.59,162.69 717.66,162.69 744.72,162.69 771.79,162.69 798.86,162.69 825.93,162.69 853.00,132.08" fill="none" stroke="#b8abef" stroke-width="2.5"/>
+<text x="519" y="376" fill="#b8abef" font-family="monospace" font-size="15">● Seed 42</text>
+<polyline points="68.00,296.35 95.07,275.44 122.14,268.72 149.21,268.72 176.28,250.80 203.34,224.67 230.41,225.41 257.48,225.41 284.55,225.41 311.62,225.41 338.69,225.41 365.76,225.41 392.83,229.89 419.90,229.89 446.97,229.89 474.03,229.89 501.10,229.89 528.17,229.89 555.24,188.08 582.31,188.08 609.38,188.08 636.45,188.08 663.52,188.08 690.59,188.08 717.66,188.08 744.72,188.08 771.79,188.08 798.86,188.08 825.93,188.08 853.00,188.08" fill="none" stroke="#c6b998" stroke-width="2.5"/>
+<text x="669" y="376" fill="#c6b998" font-family="monospace" font-size="15">● Seed 8888</text>
+</svg>

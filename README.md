@@ -1,2 +1,50 @@
-# snake-garden-lab
-A cozy pixel-art Snake experiment: watch a neural network learn by evolving, with reproducible benchmarks.
+<p align="center"><img src="assets/garden-cover.png" alt="Snake Garden Lab, an original pixel-art sunset and orchard with a small green snake" width="100%"></p>
+
+# Snake Garden Lab 🌱
+
+> ถ้าปล่อย AI ลงเกมงูโดยไม่บอกว่าต้องเดินยังไง มันจะหัดกินแอปเปิลเองได้ไหม?
+
+ผมทำสวนเล็ก ๆ ให้ AI ลองเล่นเกมงู มันมองเห็นระยะรอบตัว 7 ทิศกับทิศของแอปเปิล แล้วเลือกเองว่าจะ **เลี้ยวซ้าย ตรงไป หรือเลี้ยวขวา** ไม่มีสูตรพาเดินไปหาแอปเปิล และไม่จำว่าตาก่อนทำอะไร เกมยังมีกติกาชนกำแพงกับชนลำตัวตามปกติ
+
+## ลองดูงูสองรุ่นบนสนามเดียวกัน
+
+![Two actual simulation states on the same held-out board, the initial champion and Gen 30](assets/same-field.svg)
+
+ภาพนี้วาดจากสถานะจริงของซิมที่ Seed 2407 บนสนามทดสอบแรก งูทั้งสองเริ่มสนามเดียวกัน ภาพหยุดเมื่อครบรอบตาที่ 42 หรือเมื่อชนก่อน ไม่ใช่ภาพจำลองผลการทดลอง และหนึ่งสนามไม่ได้แทนผลทั้งหมด
+
+### แล้วมันเก่งขึ้นจริงไหม?
+
+**1.82 → 15.63 แอปเปิลต่อรอบ** คือค่าเฉลี่ยที่วัดจาก **5 Seed × 12 สนามทดสอบต่อ Seed** เทียบตัวที่ทำได้ดีที่สุดตอนรุ่น 1 กับตัวที่คัดได้ในรุ่น 30 สนามชุดนี้ไม่ถูกใช้คัดงูระหว่างฝึก กราฟแต่ละเส้นขึ้นลงได้ ไม่ได้ดีขึ้นทุกครั้ง
+
+![Measured learning curves from five training seeds](results/learning-curves.svg)
+
+อ่าน [วิธีทดลองและข้อจำกัด](docs/RESEARCH.md) หรือดู [ข้อมูลรายสนาม](results/per-map.csv) กับ [สรุปตัวเลข](results/summary.json)
+
+## เปิดสวนบนเครื่องตัวเอง
+
+ใช้ **Node.js 22 ขึ้นไป** ไม่ต้องใช้ API key, GPU หรือ `npm install`
+
+```powershell
+npm.cmd test
+npm.cmd start
+```
+
+เปิด **http://127.0.0.1:4173/** กด **เริ่มฝึกจริง** แล้วสลับดูงูรุ่นแรกกับรุ่นล่าสุด เปิดเส้นมุมมองไว้จะเห็นว่างูรับรู้อะไรก่อนเลี้ยว บน macOS/Linux ใช้ `npm` แทน `npm.cmd`
+
+รันผลวิจัยซ้ำโดยไม่ทับผลตัวอย่าง: `npm.cmd run bench -- --out results-local`
+
+## ข้างในมีอะไรบ้าง?
+
+```text
+มุมมองปัจจุบัน → Neural Network (9 → 12 → 3) → ซ้าย / ตรง / ขวา
+ฝึก 64 ตัวต่อรุ่น → คัดตัวที่ทำได้ดี → เปลี่ยนน้ำหนัก → วัดผลในสนามแยก
+```
+
+| โฟลเดอร์ | เปิดดูอะไร |
+| --- | --- |
+| `dist/` | เกม, Neural Network และ Worker ที่ฝึกบน CPU ในเบราว์เซอร์ |
+| `scripts/` | เซิร์ฟเวอร์ localhost และคำสั่งรันการทดลอง |
+| `test/` | การชน, อินพุต, การทำซ้ำด้วย Seed และการวัดผลบนสนามแยก |
+| `docs/` · `results/` | รายงานวิจัย, กราฟ และข้อมูลทดลองดิบ |
+
+**หมายเหตุ:** เป็นงานทดลองเรียนรู้ ไม่ใช่ระบบเล่น Snake ที่เหมาะที่สุด และไม่ใช่ NEAT เพราะโครงข่ายคงที่ แรงบันดาลใจจาก [คลิปของ @watchailearn](https://www.instagram.com/reels/DgxmBj7MeeY/) ภาพและโค้ดในโปรเจกต์สร้างแยกสำหรับ Lets me dev
